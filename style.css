@@ -1,0 +1,139 @@
+:root {
+  --bg1: #fdf6e3;
+  --bg2: #f5e8c7;
+  --glass: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.3);
+
+  --primary1: #d97706;
+  --primary2: #b45309;
+
+  --error: #c53030;
+  --success: #2f855a;
+
+  --muted: #6b7280;
+}
+
+/* Page */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  padding: 20px;
+}
+
+/* Container (Neumorphism) */
+.container {
+  width: 420px;
+  padding: 30px;
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid var(--glass-border);
+  box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.1),
+              -8px -8px 20px rgba(255, 255, 255, 0.6);
+}
+
+/* Title */
+h2 {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--primary2);
+}
+
+/* Inputs */
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 600;
+  color: #333;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: #fff;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+input:focus {
+  outline: none;
+  border-color: var(--primary1);
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+}
+
+/* Success Message */
+.success {
+  background: rgba(47, 133, 90, 0.1);
+  border: 1px solid rgba(47, 133, 90, 0.3);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  color: var(--success);
+  margin-bottom: 15px;
+  animation: fadeOut 0.9s ease-in 3s forwards;
+}
+
+/* Fade animation */
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    max-height: 0;
+    padding: 0;
+    margin-bottom: 0;
+    overflow: hidden;
+  }
+}
+
+/* Error Boxes */
+.field-error:empty {
+  display: none;
+}
+.field-error:not(:empty) {
+  display: block;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(197, 48, 48, 0.1);
+  border: 1px solid rgba(197, 48, 48, 0.2);
+  color: var(--error);
+  font-size: 14px;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, var(--primary1), var(--primary2));
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 16px rgba(180, 83, 9, 0.3);
+}
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+}

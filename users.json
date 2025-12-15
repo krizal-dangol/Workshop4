@@ -1,0 +1,14 @@
+[
+    {
+        "name": "krizal",
+        "email": "example@gmail.com",
+        "password_hash": "$2y$10$8Po\/I0ykmpI4dh85zet5qOonKZGoUp4pqr1J7n0w8JWEOdsBTLrS2",
+        "registered_at": "2025-12-15T04:08:02+01:00"
+    },
+    {
+        "name": "krizal",
+        "email": "kri@gmail.com",
+        "password_hash": "$2y$10$l.Xz7FS.GAAHsls4Wiu7aeoh9XFPK69uJ\/V6tYM4BylnRoaJuuBIC",
+        "registered_at": "2025-12-15T04:08:54+01:00"
+    }
+]
